@@ -74,7 +74,7 @@ export default function Contact() {
         </svg>
       ),
       label: "Location",
-      value: "Situbondo, Indonesia",
+      value: "Sumenep, Jawa Timur, Indonesia",
       href: null,
     },
     {
@@ -84,7 +84,7 @@ export default function Contact() {
         </svg>
       ),
       label: "Availability",
-      value: "Open for freelance",
+      value: "open to contact and remote work",
       href: null,
     },
   ];
@@ -123,154 +123,17 @@ export default function Contact() {
     <section id="contact" className="py-16 md:py-24 border-t border-border/30">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="bg-card border border-border/50 rounded-2xl overflow-hidden">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-0">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-0">
             {/* Left: Headline */}
-            <div className="p-8 md:p-12 lg:p-16 flex flex-col justify-center border-r border-border/30 lg:border-r lg:border-border/30">
+            <div className="p-8 md:p-12 lg:p-16 flex flex-col justify-center border-b lg:border-b-0 lg:border-r border-border/30 bg-gradient-to-br from-foreground/[0.03] to-transparent">
               <h2 className="font-display font-bold text-3xl md:text-4xl lg:text-5xl text-foreground leading-tight mb-6">
                 LET&apos;S CREATE SOMETHING EXTRAORDINARY
               </h2>
-              <div className="w-12 h-px bg-border/30"></div>
-            </div>
-
-            {/* Center: Form/Description */}
-            <div className="p-8 md:p-10 lg:p-12 flex flex-col justify-center border-r border-border/30 lg:border-r lg:border-border/30">
-              <p className="text-base md:text-lg text-muted leading-relaxed mb-8">
+              <p className="text-base md:text-lg text-muted leading-relaxed mb-8 max-w-md">
                 I&apos;m currently open for new projects, collaborations, and freelance opportunities.
                 Whether you have a specific project in mind or just want to explore possibilities, let&apos;s start a conversation.
               </p>
-
-              {status.success ? (
-                <div className="text-center py-8 px-4 flex flex-col items-center">
-                  <div className="w-14 h-14 rounded-full bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center text-emerald-500 mb-4">
-                    <svg className="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
-                    </svg>
-                  </div>
-                  <h4 className="text-lg font-bold text-foreground mb-2">Message Sent!</h4>
-                  <p className="text-sm text-muted max-w-sm leading-relaxed px-2">
-                    Thank you for reaching out. I&apos;ll get back to you within 1-2 business days.
-                  </p>
-                  <button
-                    onClick={() => setStatus((prev) => ({ ...prev, success: false }))}
-                    className="mt-6 text-sm font-bold text-foreground hover:text-muted transition-colors cursor-pointer"
-                  >
-                    Send another message
-                  </button>
-                </div>
-              ) : (
-                <form onSubmit={handleSubmit} className="flex flex-col gap-4">
-                  {status.error && (
-                    <div className="p-3 rounded-lg bg-rose-500/10 border border-rose-500/20 text-sm font-medium text-rose-500">
-                      {status.error}
-                    </div>
-                  )}
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    {/* Name Input */}
-                    <div className="flex flex-col gap-1.5">
-                      <label htmlFor="name" className="text-[10px] font-bold uppercase tracking-wider text-muted">
-                        Full Name
-                      </label>
-                      <input
-                        type="text"
-                        id="name"
-                        name="name"
-                        value={formData.name}
-                        onChange={handleChange}
-                        placeholder="Your name"
-                        autoComplete="name"
-                        className={`px-4 py-3 rounded-lg border bg-background text-sm text-foreground placeholder-muted focus:outline-none focus:ring-2 focus:ring-foreground/20 transition-all ${errors.name
-                          ? "border-rose-500 focus:border-rose-500 focus:ring-rose-500/20"
-                          : "border-border focus:border-foreground/30"
-                        }`}
-                      />
-                      {errors.name && <span className="text-[10px] font-medium text-rose-500">{errors.name}</span>}
-                    </div>
-
-                    {/* Email Input */}
-                    <div className="flex flex-col gap-1.5">
-                      <label htmlFor="email" className="text-[10px] font-bold uppercase tracking-wider text-muted">
-                        Email Address
-                      </label>
-                      <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        value={formData.email}
-                        onChange={handleChange}
-                        placeholder="your@email.com"
-                        autoComplete="email"
-                        className={`px-4 py-3 rounded-lg border bg-background text-sm text-foreground placeholder-muted focus:outline-none focus:ring-2 focus:ring-foreground/20 transition-all ${errors.email
-                          ? "border-rose-500 focus:border-rose-500 focus:ring-rose-500/20"
-                          : "border-border focus:border-foreground/30"
-                        }`}
-                      />
-                      {errors.email && <span className="text-[10px] font-medium text-rose-500">{errors.email}</span>}
-                    </div>
-                  </div>
-
-                  {/* Subject Input */}
-                  <div className="flex flex-col gap-1.5">
-                    <label htmlFor="subject" className="text-[10px] font-bold uppercase tracking-wider text-muted">
-                      Subject
-                    </label>
-                    <input
-                      type="text"
-                      id="subject"
-                      name="subject"
-                      value={formData.subject}
-                      onChange={handleChange}
-                      placeholder="What&apos;s this about?"
-                      autoComplete="off"
-                      className={`px-4 py-3 rounded-lg border bg-background text-sm text-foreground placeholder-muted focus:outline-none focus:ring-2 focus:ring-foreground/20 transition-all ${errors.subject
-                        ? "border-rose-500 focus:border-rose-500 focus:ring-rose-500/20"
-                        : "border-border focus:border-foreground/30"
-                      }`}
-                    />
-                    {errors.subject && <span className="text-[10px] font-medium text-rose-500">{errors.subject}</span>}
-                  </div>
-
-                  {/* Message Input */}
-                  <div className="flex flex-col gap-1.5">
-                    <label htmlFor="message" className="text-[10px] font-bold uppercase tracking-wider text-muted">
-                      Message
-                    </label>
-                    <textarea
-                      id="message"
-                      name="message"
-                      rows={4}
-                      value={formData.message}
-                      onChange={handleChange}
-                      placeholder="Tell me about your project..."
-                      autoComplete="off"
-                      className={`px-4 py-3 rounded-lg border bg-background text-sm text-foreground placeholder-muted focus:outline-none focus:ring-2 focus:ring-foreground/20 transition-all resize-none ${errors.message
-                        ? "border-rose-500 focus:border-rose-500 focus:ring-rose-500/20"
-                        : "border-border focus:border-foreground/30"
-                      }`}
-                    />
-                    {errors.message && <span className="text-[10px] font-medium text-rose-500">{errors.message}</span>}
-                  </div>
-
-                  {/* Submit button */}
-                  <button
-                    type="submit"
-                    disabled={status.submitting}
-                    className="mt-2 py-3 px-6 rounded-lg font-semibold text-background bg-foreground hover:bg-muted hover:text-foreground transition-all flex items-center justify-center gap-2 cursor-pointer disabled:cursor-not-allowed disabled:opacity-50 text-sm"
-                  >
-                    {status.submitting ? (
-                      <>
-                        <svg className="animate-spin h-5 w-5 text-background" fill="none" viewBox="0 0 24 24">
-                          <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
-                          <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
-                        </svg>
-                        Sending...
-                      </>
-                    ) : (
-                      "LET'S WORK TOGETHER"
-                    )}
-                  </button>
-                </form>
-              )}
+              <div className="w-12 h-px bg-border/30"></div>
             </div>
 
             {/* Right: Contact Info */}
@@ -281,7 +144,7 @@ export default function Contact() {
                 {contactInfo.map((info, idx) => (
                   <a
                     key={idx}
-                    href={info.href}
+                    href={info.href || "#"}
                     className="flex gap-4 group"
                   >
                     <div className="shrink-0 w-10 h-10 rounded-lg bg-background border border-border/50 flex items-center justify-center text-muted group-hover:text-foreground group-hover:border-foreground/30 transition-all">

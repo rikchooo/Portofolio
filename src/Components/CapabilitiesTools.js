@@ -70,8 +70,9 @@ export default function CapabilitiesTools() {
   ];
 
   const certifications = [
-    { title: "Meta Front-End Developer Certificate", issuer: "Meta / Coursera", year: "2023" },
-    { title: "Bachelor of Information Technology", issuer: "Universitas Ibrahimy", year: "2022" },
+    { title: "Frontend Web Developer", issuer: "Posnod Social Learning Platform", year: "2025" },
+    { title: "Fresh Graduate Ibrahimy University", issuer: "Information Technology", year: "2026" },
+    { title: "CO-Founder Posnod Social Learning Platform", issuer: "Software Engineering", year: "2026" },
   ];
 
   return (
@@ -127,14 +128,14 @@ export default function CapabilitiesTools() {
               </div>
             </div>
 
-            {/* Certifications & Education */}
+            {/* Experience & Education */}
             <div>
-              <h3 className="text-[10px] font-bold uppercase tracking-widest text-muted mb-6">CERTIFICATIONS & EDUCATION</h3>
+              <h3 className="text-[10px] font-bold uppercase tracking-widest text-muted mb-6">EXPERIENCE & EDUCATION</h3>
               <div className="bg-card border border-border/50 rounded-xl p-5 md:p-6">
                 <div className="space-y-4">
                   {certifications.map((cert, idx) => (
                     <div
-                      key={idx}
+                      key={idx} 
                       className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-4 border-b border-border/30 last:border-0 last:pb-0"
                     >
                       <div>

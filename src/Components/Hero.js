@@ -2,7 +2,7 @@
 
 export default function Hero() {
   return (
-    <section
+    <section 
       id="home"
       className="relative min-h-screen flex items-center pt-24 pb-12 md:pt-36 md:pb-24 overflow-hidden"
     >
@@ -45,22 +45,13 @@ export default function Hero() {
                 <path strokeLinecap="round" strokeLinejoin="round" d="M13 5l7 7-7 7M5 12h14" />
               </svg>
             </a>
-            <a
-              href="#contact"
-              className="px-7 py-4 rounded-xl font-medium text-sm uppercase tracking-wider border border-border bg-transparent hover:bg-card hover:border-foreground/20 transition-all flex items-center justify-center gap-2"
-            >
-              DOWNLOAD RESUME
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-            </a>
           </div>
 
           {/* Availability badge - mobile only */}
           <div className="lg:hidden mt-10 pt-8 border-t border-border/30 w-full max-w-xl">
             <div className="flex items-center justify-center gap-2 text-xs text-muted">
               <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-              Available for freelance projects
+              Available for contact and remote
             </div>
           </div>
         </div>
@@ -99,8 +90,8 @@ export default function Hero() {
                 <div className="flex items-center gap-3">
                   <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></div>
                   <div>
-                    <p className="text-xs font-medium text-foreground">Available for freelance</p>
-                    <p className="text-[10px] text-muted">Selective projects — Q1 2026</p>
+                    <p className="text-xs font-medium text-foreground">Available for contact and remote</p>
+                    <p className="text-[10px] text-muted">Full-Stack Web Applications</p>
                   </div>
                 </div>
               </div>

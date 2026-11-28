@@ -3,7 +3,7 @@ export default function Footer() {
 
   const socialLinks = [
     {
-      name: "GitHub",
+      name: "GitHub", 
       href: "https://github.com/rikchooo",
       icon: (
         <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
