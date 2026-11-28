@@ -51,7 +51,7 @@ export default function Hero() {
           <div className="lg:hidden mt-10 pt-8 border-t border-border/30 w-full max-w-xl">
             <div className="flex items-center justify-center gap-2 text-xs text-muted">
               <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-              Available for contact and remote
+              Available for contract and remote
             </div>
           </div>
         </div>
@@ -90,7 +90,7 @@ export default function Hero() {
                 <div className="flex items-center gap-3">
                   <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></div>
                   <div>
-                    <p className="text-xs font-medium text-foreground">Available for contact and remote</p>
+                    <p className="text-xs font-medium text-foreground">Available for contract and remote</p>
                     <p className="text-[10px] text-muted">Full-Stack Web Applications</p>
                   </div>
                 </div>

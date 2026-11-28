@@ -84,7 +84,7 @@ export default function Contact() {
         </svg>
       ),
       label: "Availability",
-      value: "open to contact and remote work",
+      value: "open to contract and remote work",
       href: null,
     },
   ];
