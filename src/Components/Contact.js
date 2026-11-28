@@ -125,7 +125,7 @@ export default function Contact() {
         <div className="bg-card border border-border/50 rounded-2xl overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-0">
             {/* Left: Headline */}
-            <div className="p-8 md:p-12 lg:p-16 flex flex-col justify-center border-b lg:border-b-0 lg:border-r border-border/30 bg-gradient-to-br from-foreground/[0.03] to-transparent">
+            <div className="p-8 md:p-12 lg:p-16 flex flex-col justify-center border-b lg:border-b-0 lg:border-r border-border/30 bg-linear-to-br from-foreground/3 to-transparent">
               <h2 className="font-display font-bold text-3xl md:text-4xl lg:text-5xl text-foreground leading-tight mb-6">
                 LET&apos;S CREATE SOMETHING EXTRAORDINARY
               </h2>
